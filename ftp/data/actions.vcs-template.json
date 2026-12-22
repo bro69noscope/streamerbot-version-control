@@ -67,9 +67,9 @@
       "triggers": [],
       "subActions": [
         {
-          "command": "{{BRO_NLLS_REPO_PATH}}external\\streamerbot\\focus_newest_hwnd.ahk",
+          "command": "C:\\Users\\ville\\myfiles\\git-repos\\next-level-live-streaming\\external\\streamerbot\\focus_newest_hwnd.ahk",
           "arguments": null,
-          "workingDir": null,
+          "workingDir": "C:\\Users\\ville\\myfiles\\git-repos\\next-level-live-streaming\\external\\streamerbot",
           "envVars": {},
           "waitForExit": 0,
           "id": "191f5d92-2ccc-446d-b1d9-5f3defe1af37",
@@ -1366,41 +1366,28 @@
       ],
       "subActions": [
         {
-          "name": ".",
-          "color": null,
-          "random": false,
-          "subActions": [
-            {
-              "destination": 0,
-              "variableName": "sbGlobBrbDuration",
-              "persisted": true,
-              "source": 0,
-              "value": "1",
-              "autoType": false,
-              "id": "d95be03a-dd5f-4af2-aad2-7d08db4a6387",
-              "weight": 0.0,
-              "type": 122,
-              "parentId": "76e419e6-d532-4f78-9a08-2bdbcf96931f",
-              "enabled": true,
-              "index": 0
-            },
-            {
-              "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
-              "runImmedately": true,
-              "id": "e667ba01-3eb9-4a13-9290-6af6eb16ca0c",
-              "weight": 0.0,
-              "type": 4,
-              "parentId": "76e419e6-d532-4f78-9a08-2bdbcf96931f",
-              "enabled": true,
-              "index": 1
-            }
-          ],
-          "id": "76e419e6-d532-4f78-9a08-2bdbcf96931f",
+          "destination": 0,
+          "variableName": "sbGlobBrbDuration",
+          "persisted": true,
+          "source": 0,
+          "value": "1",
+          "autoType": false,
+          "id": "d95be03a-dd5f-4af2-aad2-7d08db4a6387",
           "weight": 0.0,
-          "type": 99900,
+          "type": 122,
           "parentId": null,
           "enabled": true,
           "index": 0
+        },
+        {
+          "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
+          "runImmedately": true,
+          "id": "e667ba01-3eb9-4a13-9290-6af6eb16ca0c",
+          "weight": 0.0,
+          "type": 4,
+          "parentId": null,
+          "enabled": true,
+          "index": 1
         }
       ],
       "collapsedGroups": []
@@ -1427,41 +1414,28 @@
       ],
       "subActions": [
         {
-          "name": ".",
-          "color": null,
-          "random": false,
-          "subActions": [
-            {
-              "destination": 0,
-              "variableName": "sbGlobBrbDuration",
-              "persisted": true,
-              "source": 0,
-              "value": "2",
-              "autoType": false,
-              "id": "d1433861-6d48-468b-a96e-089a77dc2475",
-              "weight": 0.0,
-              "type": 122,
-              "parentId": "91daf43c-69ee-4364-b434-b09d9d3b78bd",
-              "enabled": true,
-              "index": 0
-            },
-            {
-              "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
-              "runImmedately": true,
-              "id": "b9a404b7-e1b4-4235-92d3-852a7f1bd6b2",
-              "weight": 0.0,
-              "type": 4,
-              "parentId": "91daf43c-69ee-4364-b434-b09d9d3b78bd",
-              "enabled": true,
-              "index": 1
-            }
-          ],
-          "id": "91daf43c-69ee-4364-b434-b09d9d3b78bd",
+          "destination": 0,
+          "variableName": "sbGlobBrbDuration",
+          "persisted": true,
+          "source": 0,
+          "value": "2",
+          "autoType": false,
+          "id": "d1433861-6d48-468b-a96e-089a77dc2475",
           "weight": 0.0,
-          "type": 99900,
+          "type": 122,
           "parentId": null,
           "enabled": true,
           "index": 0
+        },
+        {
+          "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
+          "runImmedately": true,
+          "id": "b9a404b7-e1b4-4235-92d3-852a7f1bd6b2",
+          "weight": 0.0,
+          "type": 4,
+          "parentId": null,
+          "enabled": true,
+          "index": 1
         }
       ],
       "collapsedGroups": []
@@ -1488,41 +1462,28 @@
       ],
       "subActions": [
         {
-          "name": ".",
-          "color": null,
-          "random": false,
-          "subActions": [
-            {
-              "destination": 0,
-              "variableName": "sbGlobBrbDuration",
-              "persisted": true,
-              "source": 0,
-              "value": "5",
-              "autoType": false,
-              "id": "38ac32a7-8b79-46be-939b-cd8f147bb3c5",
-              "weight": 0.0,
-              "type": 122,
-              "parentId": "6a3985f6-a4e3-49e7-9688-0a95777f78e8",
-              "enabled": true,
-              "index": 0
-            },
-            {
-              "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
-              "runImmedately": true,
-              "id": "dc8a6aba-3c61-476b-a317-40807bbbccbb",
-              "weight": 0.0,
-              "type": 4,
-              "parentId": "6a3985f6-a4e3-49e7-9688-0a95777f78e8",
-              "enabled": true,
-              "index": 1
-            }
-          ],
-          "id": "6a3985f6-a4e3-49e7-9688-0a95777f78e8",
+          "destination": 0,
+          "variableName": "sbGlobBrbDuration",
+          "persisted": true,
+          "source": 0,
+          "value": "5",
+          "autoType": false,
+          "id": "38ac32a7-8b79-46be-939b-cd8f147bb3c5",
           "weight": 0.0,
-          "type": 99900,
+          "type": 122,
           "parentId": null,
           "enabled": true,
           "index": 0
+        },
+        {
+          "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
+          "runImmedately": true,
+          "id": "dc8a6aba-3c61-476b-a317-40807bbbccbb",
+          "weight": 0.0,
+          "type": 4,
+          "parentId": null,
+          "enabled": true,
+          "index": 1
         }
       ],
       "collapsedGroups": []
@@ -1549,99 +1510,86 @@
       ],
       "subActions": [
         {
-          "name": ".",
-          "color": null,
-          "random": false,
+          "actionId": "81cf7280-78e2-4334-a82c-043ead61be16",
+          "runImmedately": true,
+          "id": "cc59bd0f-b30f-454a-81c0-3dec3d7e7105",
+          "weight": 0.0,
+          "type": 4,
+          "parentId": null,
+          "enabled": true,
+          "index": 0
+        },
+        {
+          "title": "input BrbDuration",
+          "prompt": "brb in ... (minutes)",
+          "originalText": "",
+          "outputVariable": "sbArgInputDuration",
+          "autoTypeOutput": false,
+          "id": "1cafb50f-57ec-4cb0-9f45-45916fd24998",
+          "weight": 0.0,
+          "type": 1023,
+          "parentId": null,
+          "enabled": true,
+          "index": 1
+        },
+        {
+          "input": "%success%",
+          "operation": 0,
+          "value": "True",
+          "autoType": true,
           "subActions": [
             {
-              "actionId": "81cf7280-78e2-4334-a82c-043ead61be16",
-              "runImmedately": true,
-              "id": "cc59bd0f-b30f-454a-81c0-3dec3d7e7105",
-              "weight": 0.0,
-              "type": 4,
-              "parentId": "46114a63-fcf3-4e6f-995a-60f9ca1bd7b0",
-              "enabled": true,
-              "index": 0
-            },
-            {
-              "title": "input BrbDuration",
-              "prompt": "brb in ... (minutes)",
-              "originalText": "",
-              "outputVariable": "sbArgInputDuration",
-              "autoTypeOutput": false,
-              "id": "1cafb50f-57ec-4cb0-9f45-45916fd24998",
-              "weight": 0.0,
-              "type": 1023,
-              "parentId": "46114a63-fcf3-4e6f-995a-60f9ca1bd7b0",
-              "enabled": true,
-              "index": 1
-            },
-            {
-              "input": "%success%",
-              "operation": 0,
-              "value": "True",
-              "autoType": true,
+              "random": false,
               "subActions": [
                 {
-                  "random": false,
-                  "subActions": [
-                    {
-                      "destination": 0,
-                      "variableName": "sbGlobBrbDuration",
-                      "persisted": true,
-                      "source": 0,
-                      "value": "%sbArgInputDuration%",
-                      "autoType": false,
-                      "id": "240515aa-12e3-4862-bddd-5d5202b1dfa9",
-                      "weight": 0.0,
-                      "type": 122,
-                      "parentId": "1918bbe3-295b-4d99-9c3d-34060f30b00f",
-                      "enabled": true,
-                      "index": 0
-                    },
-                    {
-                      "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
-                      "runImmedately": true,
-                      "id": "ff4ac125-1b6b-4bf0-9219-284a65cb1b8f",
-                      "weight": 0.0,
-                      "type": 4,
-                      "parentId": "1918bbe3-295b-4d99-9c3d-34060f30b00f",
-                      "enabled": true,
-                      "index": 1
-                    }
-                  ],
-                  "id": "1918bbe3-295b-4d99-9c3d-34060f30b00f",
+                  "destination": 0,
+                  "variableName": "sbGlobBrbDuration",
+                  "persisted": true,
+                  "source": 0,
+                  "value": "%sbArgInputDuration%",
+                  "autoType": false,
+                  "id": "240515aa-12e3-4862-bddd-5d5202b1dfa9",
                   "weight": 0.0,
-                  "type": 99901,
-                  "parentId": null,
+                  "type": 122,
+                  "parentId": "1918bbe3-295b-4d99-9c3d-34060f30b00f",
                   "enabled": true,
                   "index": 0
                 },
                 {
-                  "random": false,
-                  "subActions": [],
-                  "id": "c94ac957-806d-48f1-a9f8-043181de991d",
+                  "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
+                  "runImmedately": true,
+                  "id": "ff4ac125-1b6b-4bf0-9219-284a65cb1b8f",
                   "weight": 0.0,
-                  "type": 99902,
-                  "parentId": null,
+                  "type": 4,
+                  "parentId": "1918bbe3-295b-4d99-9c3d-34060f30b00f",
                   "enabled": true,
                   "index": 1
                 }
               ],
-              "id": "5b064650-0cde-4459-aa6b-66704efd97af",
+              "id": "1918bbe3-295b-4d99-9c3d-34060f30b00f",
               "weight": 0.0,
-              "type": 120,
-              "parentId": "46114a63-fcf3-4e6f-995a-60f9ca1bd7b0",
+              "type": 99901,
+              "parentId": null,
               "enabled": true,
-              "index": 2
+              "index": 0
+            },
+            {
+              "random": false,
+              "subActions": [],
+              "id": "c94ac957-806d-48f1-a9f8-043181de991d",
+              "weight": 0.0,
+              "type": 99902,
+              "parentId": null,
+              "enabled": true,
+              "index": 1
             }
           ],
-          "id": "46114a63-fcf3-4e6f-995a-60f9ca1bd7b0",
+          "id": "5b064650-0cde-4459-aa6b-66704efd97af",
           "weight": 0.0,
-          "type": 99900,
+          "type": 120,
           "parentId": null,
           "enabled": true,
-          "index": 0
+          "index": 2
         }
       ],
       "collapsedGroups": []
@@ -1660,7 +1608,7 @@
       "triggers": [
         {
           "sceneName": "scene__lounge",
-          "obsId": null,
+          "obsId": "27af1dd2-f380-4d23-b51a-67edd22b6e79",
           "id": "79042708-60ed-4516-a785-e7c5da4811b7",
           "type": 14004,
           "enabled": true,
@@ -1669,90 +1617,77 @@
       ],
       "subActions": [
         {
-          "name": ".",
-          "color": null,
-          "random": false,
+          "source": 0,
+          "variableName": "sbGlobSkipBrbAutoHide",
+          "persisted": true,
+          "destinationVariable": "sbArgSkipBrbAutoHide",
+          "defaultValue": null,
+          "id": "205e52de-6a59-48aa-ac6b-4fdc73af55b9",
+          "weight": 0.0,
+          "type": 121,
+          "parentId": null,
+          "enabled": true,
+          "index": 0
+        },
+        {
+          "input": "%sbArgSkipBrbAutoHide%",
+          "operation": 0,
+          "value": "true",
+          "autoType": true,
           "subActions": [
             {
-              "source": 0,
-              "variableName": "sbGlobSkipBrbAutoHide",
-              "persisted": true,
-              "destinationVariable": "sbArgSkipBrbAutoHide",
-              "defaultValue": null,
-              "id": "205e52de-6a59-48aa-ac6b-4fdc73af55b9",
+              "random": false,
+              "subActions": [
+                {
+                  "destination": 0,
+                  "variableName": "sbGlobSkipBrbAutoHide",
+                  "persisted": true,
+                  "source": 0,
+                  "value": false,
+                  "autoType": true,
+                  "id": "66dd49c3-343e-4b9c-9f2c-0eb1f0384e22",
+                  "weight": 0.0,
+                  "type": 122,
+                  "parentId": "60a6c672-9fe6-4bb3-b749-ef9cd54c1bc3",
+                  "enabled": true,
+                  "index": 0
+                }
+              ],
+              "id": "60a6c672-9fe6-4bb3-b749-ef9cd54c1bc3",
               "weight": 0.0,
-              "type": 121,
-              "parentId": "7d905b9b-791d-4624-8e60-73aa640f6a05",
+              "type": 99901,
+              "parentId": "8c363bef-7ff3-4c71-a2ec-64541beb78a6",
               "enabled": true,
               "index": 0
             },
             {
-              "input": "%sbArgSkipBrbAutoHide%",
-              "operation": 0,
-              "value": "true",
-              "autoType": true,
+              "random": false,
               "subActions": [
                 {
-                  "random": false,
-                  "subActions": [
-                    {
-                      "destination": 0,
-                      "variableName": "sbGlobSkipBrbAutoHide",
-                      "persisted": true,
-                      "source": 0,
-                      "value": false,
-                      "autoType": true,
-                      "id": "66dd49c3-343e-4b9c-9f2c-0eb1f0384e22",
-                      "weight": 0.0,
-                      "type": 122,
-                      "parentId": "60a6c672-9fe6-4bb3-b749-ef9cd54c1bc3",
-                      "enabled": true,
-                      "index": 0
-                    }
-                  ],
-                  "id": "60a6c672-9fe6-4bb3-b749-ef9cd54c1bc3",
+                  "actionId": "7ebb29d2-03f0-4138-9bdb-805848dfe3c6",
+                  "runImmedately": true,
+                  "id": "cd398c69-4969-4b5c-9b2a-2b563b181acf",
                   "weight": 0.0,
-                  "type": 99901,
-                  "parentId": "8c363bef-7ff3-4c71-a2ec-64541beb78a6",
+                  "type": 4,
+                  "parentId": "98148655-d7d2-494b-af14-ecd90eb6d8ff",
                   "enabled": true,
                   "index": 0
-                },
-                {
-                  "random": false,
-                  "subActions": [
-                    {
-                      "actionId": "7ebb29d2-03f0-4138-9bdb-805848dfe3c6",
-                      "runImmedately": true,
-                      "id": "cd398c69-4969-4b5c-9b2a-2b563b181acf",
-                      "weight": 0.0,
-                      "type": 4,
-                      "parentId": "98148655-d7d2-494b-af14-ecd90eb6d8ff",
-                      "enabled": true,
-                      "index": 0
-                    }
-                  ],
-                  "id": "98148655-d7d2-494b-af14-ecd90eb6d8ff",
-                  "weight": 0.0,
-                  "type": 99902,
-                  "parentId": "8c363bef-7ff3-4c71-a2ec-64541beb78a6",
-                  "enabled": true,
-                  "index": 1
                 }
               ],
-              "id": "8c363bef-7ff3-4c71-a2ec-64541beb78a6",
+              "id": "98148655-d7d2-494b-af14-ecd90eb6d8ff",
               "weight": 0.0,
-              "type": 120,
-              "parentId": "7d905b9b-791d-4624-8e60-73aa640f6a05",
+              "type": 99902,
+              "parentId": "8c363bef-7ff3-4c71-a2ec-64541beb78a6",
               "enabled": true,
               "index": 1
             }
           ],
-          "id": "7d905b9b-791d-4624-8e60-73aa640f6a05",
+          "id": "8c363bef-7ff3-4c71-a2ec-64541beb78a6",
           "weight": 0.0,
-          "type": 99900,
+          "type": 120,
           "parentId": null,
           "enabled": true,
-          "index": 0
+          "index": 1
         }
       ],
       "collapsedGroups": []
@@ -1779,39 +1714,26 @@
       ],
       "subActions": [
         {
-          "name": ".",
-          "color": null,
-          "random": false,
-          "subActions": [
-            {
-              "timerId": "2b2a386a-f4fc-4b53-a642-958028f231f1",
-              "state": 1,
-              "id": "e863c275-17c1-495f-87a7-b0ac1c89133f",
-              "weight": 0.0,
-              "type": 8,
-              "parentId": "03d56ddc-b7be-414a-9c96-137d091b95a5",
-              "enabled": true,
-              "index": 0
-            },
-            {
-              "sceneName": "scene__lounge",
-              "sourceName": "text__brb_in_x_mins",
-              "state": 1,
-              "connectionId": "00000000-0000-0000-0000-000000000000",
-              "id": "a474b8fc-e9cd-4166-a95b-b76791b20094",
-              "weight": 0.0,
-              "type": 30,
-              "parentId": "03d56ddc-b7be-414a-9c96-137d091b95a5",
-              "enabled": true,
-              "index": 1
-            }
-          ],
-          "id": "03d56ddc-b7be-414a-9c96-137d091b95a5",
+          "timerId": "2b2a386a-f4fc-4b53-a642-958028f231f1",
+          "state": 1,
+          "id": "e863c275-17c1-495f-87a7-b0ac1c89133f",
           "weight": 0.0,
-          "type": 99900,
+          "type": 8,
           "parentId": null,
           "enabled": true,
           "index": 0
+        },
+        {
+          "sceneName": "scene__lounge",
+          "sourceName": "text__brb_in_x_mins",
+          "state": 1,
+          "connectionId": "00000000-0000-0000-0000-000000000000",
+          "id": "a474b8fc-e9cd-4166-a95b-b76791b20094",
+          "weight": 0.0,
+          "type": 30,
+          "parentId": null,
+          "enabled": true,
+          "index": 1
         }
       ],
       "collapsedGroups": []

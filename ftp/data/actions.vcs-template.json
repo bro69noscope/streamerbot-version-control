@@ -67,9 +67,9 @@
       "triggers": [],
       "subActions": [
         {
-          "command": "{{BRO_NLLS_REPO_PATH}}external\\streamerbot\\focus_newest_hwnd.ahk",
+          "command": "{{BRO_NLLS_REPO_PATH}}\\external\\streamerbot\\focus_newest_hwnd.ahk",
           "arguments": null,
-          "workingDir": "{{BRO_NLLS_REPO_PATH}}external\\streamerbot",
+          "workingDir": "{{BRO_NLLS_REPO_PATH}}\\external\\streamerbot",
           "envVars": {},
           "waitForExit": 0,
           "id": "191f5d92-2ccc-446d-b1d9-5f3defe1af37",

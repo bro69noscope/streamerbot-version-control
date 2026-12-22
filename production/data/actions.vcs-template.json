@@ -2441,6 +2441,67 @@
         }
       ],
       "collapsedGroups": ["0e31b1ce-ee30-485e-9fa4-e83d9b82321e"]
+    },
+    {
+      "id": "e61caf56-f30e-4e55-b655-51e68b732c00",
+      "queue": "00000000-0000-0000-0000-000000000000",
+      "enabled": true,
+      "excludeFromHistory": false,
+      "excludeFromPending": false,
+      "name": "sbact__SetBrb3",
+      "group": "Common/General/ManageBrb",
+      "alwaysRun": false,
+      "randomAction": false,
+      "concurrent": false,
+      "triggers": [
+        {
+          "variables": {},
+          "id": "fdc72f21-0c81-41c1-ac74-e85f60d478c9",
+          "type": 702,
+          "enabled": true,
+          "exclusions": []
+        }
+      ],
+      "subActions": [
+        {
+          "name": ".",
+          "color": null,
+          "random": false,
+          "subActions": [
+            {
+              "destination": 0,
+              "variableName": "sbGlobBrbDuration",
+              "persisted": true,
+              "source": 0,
+              "value": "3",
+              "autoType": false,
+              "id": "297b210f-26ae-4654-8bc5-9bcc353047e7",
+              "weight": 0.0,
+              "type": 122,
+              "parentId": "80231775-bd7d-4aa9-a2a5-dcb73c8661cb",
+              "enabled": true,
+              "index": 0
+            },
+            {
+              "actionId": "4410fd5b-4484-4145-ae97-403fa3f1378a",
+              "runImmedately": true,
+              "id": "018e3efd-657d-45c3-9ecc-e3fbaeeb7791",
+              "weight": 0.0,
+              "type": 4,
+              "parentId": "80231775-bd7d-4aa9-a2a5-dcb73c8661cb",
+              "enabled": true,
+              "index": 1
+            }
+          ],
+          "id": "80231775-bd7d-4aa9-a2a5-dcb73c8661cb",
+          "weight": 0.0,
+          "type": 99900,
+          "parentId": null,
+          "enabled": true,
+          "index": 0
+        }
+      ],
+      "collapsedGroups": []
     }
   ]
 }

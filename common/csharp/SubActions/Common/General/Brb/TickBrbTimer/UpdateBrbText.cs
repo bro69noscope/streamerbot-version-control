@@ -4,8 +4,8 @@ public partial class CPHInline
 {
     public bool Execute()
     {
-        var start = CPH.GetGlobalVar<DateTime>("sbGlobBrbStartTime", true);
-        var duration = CPH.GetGlobalVar<string>("sbGlobBrbDuration", true);
+        var start = CPH.GetGlobalVar<DateTime>("sbGlob__BrbStartTime", true);
+        var duration = CPH.GetGlobalVar<string>("sbGlob__BrbDuration", true);
         var elapsed = DateTime.Now - start;
 
         var durationText = int.TryParse(duration, out var mins)

@@ -260,7 +260,7 @@
           "index": 5
         },
         {
-          "variableName": "sbArgHideFiltersTargetScene",
+          "variableName": "sbArg__HideFiltersTargetScene",
           "value": "scene__metascene",
           "autoType": true,
           "id": "cc35c747-dc15-4aba-9ea2-0fd3f9d04b28",
@@ -1098,9 +1098,9 @@
         },
         {
           "source": 0,
-          "variableName": "sbGlobBrbDuration",
+          "variableName": "sbGlob__BrbDuration",
           "persisted": true,
-          "destinationVariable": "sbArgBrbDuration",
+          "destinationVariable": "sbArg__BrbDuration",
           "defaultValue": null,
           "id": "17c8cea7-fe75-4e63-9107-7ffcbb9dcf6f",
           "weight": 0.0,
@@ -1206,7 +1206,7 @@
       "subActions": [
         {
           "destination": 0,
-          "variableName": "sbGlobBrbDuration",
+          "variableName": "sbGlob__BrbDuration",
           "persisted": true,
           "source": 0,
           "value": "1",
@@ -1254,7 +1254,7 @@
       "subActions": [
         {
           "destination": 0,
-          "variableName": "sbGlobBrbDuration",
+          "variableName": "sbGlob__BrbDuration",
           "persisted": true,
           "source": 0,
           "value": "2",
@@ -1302,7 +1302,7 @@
       "subActions": [
         {
           "destination": 0,
-          "variableName": "sbGlobBrbDuration",
+          "variableName": "sbGlob__BrbDuration",
           "persisted": true,
           "source": 0,
           "value": "5",
@@ -1362,7 +1362,7 @@
           "title": "input BrbDuration",
           "prompt": "brb in ... (minutes)",
           "originalText": "",
-          "outputVariable": "sbArgInputDuration",
+          "outputVariable": "sbArg__InputDuration",
           "autoTypeOutput": false,
           "id": "1cafb50f-57ec-4cb0-9f45-45916fd24998",
           "weight": 0.0,
@@ -1382,10 +1382,10 @@
               "subActions": [
                 {
                   "destination": 0,
-                  "variableName": "sbGlobBrbDuration",
+                  "variableName": "sbGlob__BrbDuration",
                   "persisted": true,
                   "source": 0,
-                  "value": "%sbArgInputDuration%",
+                  "value": "%sbArg__InputDuration%",
                   "autoType": false,
                   "id": "240515aa-12e3-4862-bddd-5d5202b1dfa9",
                   "weight": 0.0,
@@ -1457,9 +1457,9 @@
       "subActions": [
         {
           "source": 0,
-          "variableName": "sbGlobSkipBrbAutoHide",
+          "variableName": "sbGlob__SkipBrbAutoHide",
           "persisted": true,
-          "destinationVariable": "sbArgSkipBrbAutoHide",
+          "destinationVariable": "sbArg__SkipBrbAutoHide",
           "defaultValue": null,
           "id": "205e52de-6a59-48aa-ac6b-4fdc73af55b9",
           "weight": 0.0,
@@ -1469,7 +1469,7 @@
           "index": 0
         },
         {
-          "input": "%sbArgSkipBrbAutoHide%",
+          "input": "%sbArg__SkipBrbAutoHide%",
           "operation": 0,
           "value": "true",
           "autoType": true,
@@ -1479,7 +1479,7 @@
               "subActions": [
                 {
                   "destination": 0,
-                  "variableName": "sbGlobSkipBrbAutoHide",
+                  "variableName": "sbGlob__SkipBrbAutoHide",
                   "persisted": true,
                   "source": 0,
                   "value": false,
@@ -1898,7 +1898,7 @@
       ],
       "subActions": [
         {
-          "value": "takes a `sbArgHideFiltersTargetScene` argument",
+          "value": "takes a `sbArg__HideFiltersTargetScene` argument",
           "color": "",
           "id": "8a0d2f1b-c8c1-4d16-bc7b-3fa6c927a9fe",
           "weight": 0.0,
@@ -1962,7 +1962,7 @@
           "index": 0
         },
         {
-          "variableName": "sbArgHideFiltersTargetScene",
+          "variableName": "sbArg__HideFiltersTargetScene",
           "value": "%currentScene%",
           "autoType": true,
           "id": "cb47bc6a-0c3c-47d4-a926-cf19f1e7ffc4",
@@ -2256,7 +2256,7 @@
       "triggers": [],
       "subActions": [
         {
-          "variableName": "sbArgDebugThis",
+          "variableName": "sbArg__DebugThis",
           "value": 1,
           "autoType": true,
           "id": "5a388293-3ee0-481f-88d5-d7830873100c",
@@ -2377,7 +2377,7 @@
       "subActions": [
         {
           "destination": 0,
-          "variableName": "sbGlobBrbDuration",
+          "variableName": "sbGlob__BrbDuration",
           "persisted": true,
           "source": 0,
           "value": "3",

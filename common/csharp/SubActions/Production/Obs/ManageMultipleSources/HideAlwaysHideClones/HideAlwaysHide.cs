@@ -8,7 +8,7 @@ public partial class CPHInline
 
     public bool Execute()
     {
-        CPH.TryGetArg("sbArgDebugThis", out bool debugEnabled);
+        CPH.TryGetArg("sbArg__DebugThis", out bool debugEnabled);
 
         var scenes = JObject.Parse(CPH.ObsSendRaw("GetSceneList", "{}", ObsConn.Prod))["scenes"];
         if (debugEnabled)

@@ -9,7 +9,7 @@ public partial class CPHInline
 
     public bool Execute()
     {
-        CPH.TryGetArg("sbArgDebugThis", out bool debugEnabled);
+        CPH.TryGetArg("sbArg__DebugThis", out bool debugEnabled);
 
         string raw = CPH.ObsSendRaw(
             "GetSceneItemList",

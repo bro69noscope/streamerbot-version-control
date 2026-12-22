@@ -5,14 +5,14 @@ public partial class CPHInline
 {
     public bool Execute()
     {
-        CPH.TryGetArg("sbArgDebugThis", out bool debugEnabled);
+        CPH.TryGetArg("sbArg__DebugThis", out bool debugEnabled);
 
         if (
-            !CPH.TryGetArg("sbArgBrbDuration", out string brbDuration)
+            !CPH.TryGetArg("sbArg__BrbDuration", out string brbDuration)
             || string.IsNullOrEmpty(brbDuration)
         )
         {
-            BroLogger.Error("sbArgBrbDuration arg missing");
+            BroLogger.Error("sbArg__BrbDuration arg missing");
             return false;
         }
 

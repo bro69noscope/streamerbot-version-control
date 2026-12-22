@@ -5,7 +5,7 @@ using Newtonsoft.Json.Linq;
 
 public partial class CPHInline
 {
-    private const string TargetSceneArg = "sbArgHideFiltersTargetScene";
+    private const string TargetSceneArg = "sbArg__HideFiltersTargetScene";
 
     private static readonly string[] ExcludedFilterNames = ["filter__spout_output"];
 

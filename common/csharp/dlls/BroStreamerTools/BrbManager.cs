@@ -9,10 +9,10 @@ public static class BrbManager
     {
         BroLogger.Info($"BRB started: {duration} minutes");
 
-        Invoke(cph, "SetGlobalVar", "sbGlobBrbDuration", duration, true);
-        Invoke(cph, "SetGlobalVar", "sbGlobBrbStartTime", DateTime.Now, true);
+        Invoke(cph, "SetGlobalVar", "sbGlob__BrbDuration", duration, true);
+        Invoke(cph, "SetGlobalVar", "sbGlob__BrbStartTime", DateTime.Now, true);
 
-        const string skipAutoHideVar = "sbGlobSkipBrbAutoHide";
+        const string skipAutoHideVar = "sbGlob__SkipBrbAutoHide";
         string scene = (string)Invoke(cph, "ObsGetCurrentScene", 0);
 
         if (debugEnabled)
